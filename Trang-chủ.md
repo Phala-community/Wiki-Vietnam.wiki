@@ -1,4 +1,4 @@
-Chào mừng bạn đến với Vietnam Wiki!
+Chào mừng bạn đến với Phala Wiki Việt Nam!
 * Nhật ký: Nhật ký phát hành của Phala Core
 * [Whitepaper kỹ thuật](https://github.com/Phala-Network/Whitepaper): Hiểu cách mạng Phala hoạt động
 * Whitepaper kinh tế mã thông báo: Hiểu kinh tế mã thông báo của Mạng Phala
