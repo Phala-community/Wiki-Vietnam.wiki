@@ -22,8 +22,8 @@ Bạn có thể tạo một tài khoản với các ký tự cụ thể. Chờ n
 ### Nhận tPHA
 Bạn có thể nhận được Phala testnet token `tPHA` qua vòi Phala: 25 tPHA / người dùng mỗi ngày.
 
-* Sử dụng vòi Telegram: nhập `/drip [your testnet address]`
-* Sử dụng vòi Riot: nhập `!drip [your testnet address]`
+* Sử dụng [Vòi Telegram](https://t.me/phalafaucet): nhập `/drip [your testnet address]`
+* Sử dụng [Vòi Riot](https://matrix.to/#/!rFWHjdPDdmsaJzqRRG:matrix.org?via=matrix.org): nhập `!drip [your testnet address]`
 
 ## (1/4)Chuyển đổi tài sản của bạn
 1. Mở https://app.phala.network/wallet
