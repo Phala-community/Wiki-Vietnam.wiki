@@ -8,12 +8,20 @@
   - [Tại sao nó hiển thị `insufficientblance` khi tôi xác minh tài khoản của mình?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Tại-sao-nó-hiển-thị-insufficientblance-khi-tôi-xác-minh-tài-khoản-của-mình)
   - [Tại sao thiếu phần hướng dẫn Trò Chơi Đoán Giá Bí Mật?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Tại-sao-thiếu-phần-hướng-dẫn-Trò-Chơi-&Dstrokoán-Giá-Bí-Mật)
   - [Tôi có thể liên kết nhiều tài khoản testnet với 1 tên người dùng Telegram / địa chỉ ETH không?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Tôi-có-thể-liên-kết-nhiều-tài-khoản-testnet-với-1-tên-người-dùng-Telegram--địa-chỉ-ETH-không)
-* Full-Node
+* [Full-Node](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#full-node)
   - [Làm thế nào để thiết lập một full-node?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Làm-thế-nào-để-thiết-lập-một-full-node)
   - [Điều gì sẽ xảy ra nếu tôi vô tình tắt node của mình?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Điều-gì-sẽ-xảy-ra-nếu-tôi-vô-tình-tắt-node-của-mình)
   - [Tôi nên làm gì sau khi nó hiển thị `InvalidLestenMultiaddr` ?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Tôi-nên-làm-gì-sau-khi-nó-hiển-thị-InvalidLestenMultiaddr)
   - [Sự khác biệt giữa TEE, GK và Node trên Bảng điều khiển Phala là gì?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Sự-khác-biệt-giữa-TEE,-GK-và-Node-trên-Bảng-điều-khiển-Phala-là-gì)
   - [Tôi có thể liên kết nhiều nút với một tài khoản testnet không?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Tôi-có-thể-liên-kết-nhiều-nút-với-một-tài-khoản-testnet-không)
+  - [Kiểm tra kỷ nguyên hiệu quả của tôi ở đâu?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Kiểm-tra-kỷ-nguyên-hiệu-quả-của-tôi-ở-đâu)
+* [Gatekeeper](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Gatekeeper)
+  - [Có yêu cầu gì để trở thành Gatekeeper không?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Có-yêu-cầu-gì-để-trở-thành-Gatekeeper-không)
+  - [Gặp trường hợp này khi đăng ký TEE](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Gặp-trường-hợp-này-khi-đăng-ký-TEE)
+  - [Gặp lỗi này như bên dưới](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Gặp-lỗi-này-như-bên-dưới)
+  - [Gặp `libsgx_urts.so:`](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Gặp-libsgx_urtsso)
+  - [Có cần thiết phải chạy nút Gatekeeper với IP tĩnh không?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Có-cần-thiết-phải-chạy-nút-Gatekeeper-với-IP-tĩnh-không)
+  - [Tôi có thể chạy bao nhiêu nút Gatekeeper trên một thiết bị?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Tôi-có-thể-chạy-bao-nhiêu-nút-Gatekeeper-trên-một-thiết-bị)
   - [Kiểm tra kỷ nguyên hiệu quả của tôi ở đâu?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Kiểm-tra-kỷ-nguyên-hiệu-quả-của-tôi-ở-đâu)
 
 ***
@@ -57,6 +65,36 @@ curl -sL https://github.com/Phala-Network/phala-blockchain/releases/download/poc
 
 ### Tôi có thể liên kết nhiều nút với một tài khoản testnet không?
 Một nút chỉ có thể được liên kết với một tài khoản testnet. Nếu bạn đang chạy 20 nút, bạn phải tạo 20 tài khoản testnet và đặt danh tính trên chuỗi cho tất cả chúng. :)
+
+### Kiểm tra kỷ nguyên hiệu quả của tôi ở đâu?
+Vui lòng truy cập https://poc2-dashboard.phala.network/#/
+
+# Gatekeeper
+### Có yêu cầu gì để trở thành Gatekeeper không?
+Nút Gatekeeper RẤT QUAN TRỌNG đối với Mạng Phala. Nó phải chạy 24/7 với môi trường mạng băng thông rộng và ổn định, đồng thời phải liên tục nâng cấp với tất cả các bản cập nhật của Phala.
+
+Hiện tại, bạn chỉ có thể sử dụng **mã Linux** để vận hành nút Gatekeeper của mình. Ngoài ra, bạn có thể bị **cắt và mất PHA của bạn** khi ngoại tuyến hoặc thực hiện sai thao tác. Chúng tôi sẽ không đề nghị bạn thiết lập nút Gatekeeper trừ khi bạn đã quen thuộc với hệ thống Linux. :)
+
+Để thiết lập Gatekeeper Node, bạn cần:
+* Một thiết bị có CPU Intel cao hơn thế hệ thứ 6 và vượt qua [bài kiểm tra SGX](https://forum.phala.network/t/bounty-motherboard-sgx-test/27). Bạn có thể tham khảo [danh sách thiết bị](https://github.com/Phala-community/Wiki-Vietnam/wiki/Danh-s%C3%A1ch-ph%E1%BA%A7n-c%E1%BB%A9ng-SGX) đã vượt qua trước đó.
+* Làm theo [hướng dẫn](https://wiki.phala.network/en-us/basics/run-a-gatekeeper/).
+
+### Gặp lỗi này như bên dưới
+```
+Error while dialing /dns/telemetry.polkadot.io/tcp/443/x-parity-wss/%2Fsubmit%2F: Custom { kind: Other, error: Other(B(A(Transport(ResolveError { domain_name: "telemetry.polkadot.io", error: Custom { kind: Other, error: "failed to lookup address information: Temporary failure in name resolution" } })))) }
+2020-07-19 00:05:46   Syncing 22.0 bps, target=#14892 (1 peers), best: #10939 (0xf733…4443), finalized #10939 (0xf733…4443),  21.2kiB/s  0.4kiB/s
+2020-07-19 00:05:47  Discovered new external address for our node: /ip4/112.93.255.201/tcp/30333/p2p/12D3KooWRmyyn4it51aWwD5CEh5bqN4A4Ya6aoNZ5P7YptTFVM2j
+```
+Có thể do mạng của bạn không ổn định. Và đó chỉ là một cảnh báo sẽ không ảnh hưởng đến cài đặt nút.
+
+### Gặp `libsgx_urts.so` :
+Vui lòng tải xuống phiên bản trình điều khiển SGX mới nhất tại https://01.org/intel-softwareguard-extensions/downloads/intel-sgx-dcap-1.7-release
+
+### Có cần thiết phải chạy nút Gatekeeper với IP tĩnh không?
+Không. Nhưng có thể có khả năng ngoại tuyến nếu bạn đang chạy với một IP mạng nội bộ.
+
+### Tôi có thể chạy bao nhiêu nút Gatekeeper trên một thiết bị?
+Một thiết bị có SGX chỉ có thể chạy MỘT nút Gatekeeper.
 
 ### Kiểm tra kỷ nguyên hiệu quả của tôi ở đâu?
 Vui lòng truy cập https://poc2-dashboard.phala.network/#/
