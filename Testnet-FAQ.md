@@ -7,7 +7,7 @@
   - [Làm thế nào để yêu cầu test token?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Làm-thế-nào-để-yêu-cầu-test-token)
   - [Tại sao nó hiển thị không đủ thông báo khi tôi xác minh tài khoản của mình?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Tại-sao-nó-hiển-thị-không-đủ-thông-báo-khi-tôi-xác-minh-tài-khoản-của-mình)
   - [Tại sao thiếu phần hướng dẫn Trò Chơi Đoán Giá Bí Mật?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Tại-sao-thiếu-phần-hướng-dẫn-Trò-Chơi-Đoán-Giá-Bí-Mật)
-  - [Tôi có thể liên kết nhiều tài khoản testnet với 1 tên người dùng Telegram/địa chỉ ETH không?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Tôi-có-thể-liên-kết-nhiều-tài-khoản-testnet-với-1-tên-người-dùng-Telegram--địa-chỉ-ETH-không)
+  - [Tôi có thể liên kết nhiều tài khoản testnet với 1 tên người dùng Telegram/địa chỉ ETH không?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Tôi-có-thể-liên-kết-nhiều-tài-khoản-testnet-với-1-tên-người-dùng-Telegram-địa-chỉ-ETH-không)
 
 ***
 # Sự kiện & Thủ tục
