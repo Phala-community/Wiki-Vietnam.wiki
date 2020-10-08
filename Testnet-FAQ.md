@@ -12,9 +12,9 @@
   - [Làm thế nào để thiết lập một full-node?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Làm-thế-nào-để-thiết-lập-một-full-node)
   - [Điều gì sẽ xảy ra nếu tôi vô tình tắt node của mình?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Điều-gì-sẽ-xảy-ra-nếu-tôi-vô-tình-tắt-node-của-mình)
   - [Tôi nên làm gì sau khi nó hiển thị `InvalidLestenMultiaddr` ?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Tôi-nên-làm-gì-sau-khi-nó-hiển-thị-InvalidLestenMultiaddr)
-  - [](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Điều-gì-sẽ-xảy-ra-nếu-tôi-vô-tình-tắt-node-của-mình)
-  - [](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Điều-gì-sẽ-xảy-ra-nếu-tôi-vô-tình-tắt-node-của-mình)
-  - [](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Điều-gì-sẽ-xảy-ra-nếu-tôi-vô-tình-tắt-node-của-mình)
+  - [Sự khác biệt giữa TEE, GK và Node trên Bảng điều khiển Phala là gì?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Sự-khác-biệt-giữa-TEE,-GK-và-Node-trên-Bảng-điều-khiển-Phala-là-gì)
+  - [Tôi có thể liên kết nhiều nút với một tài khoản testnet không?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Tôi-có-thể-liên-kết-nhiều-nút-với-một-tài-khoản-testnet-không)
+  - [Kiểm tra kỷ nguyên hiệu quả của tôi ở đâu?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Kiểm-tra-kỷ-nguyên-hiệu-quả-của-tôi-ở-đâu)
 
 ***
 # Sự kiện & Thủ tục
@@ -31,3 +31,32 @@ Vui lòng tham gia https://t.me/phalafaucet và gửi `/drip [your testnet addre
 
 ### Tôi có thể liên kết nhiều tài khoản testnet với 1 tên người dùng Telegram / địa chỉ ETH không?
 Vâng.
+
+# Full-node
+### Làm thế nào để thiết lập một full-node?
+Vui lòng tham khảo [hướng dẫn của chúng tôi](https://wiki.phala.network/en-us/basics/run-a-full-node/) với máy tính VPS hoặc Ubuntu 18.04.
+
+### Điều gì sẽ xảy ra nếu tôi vô tình tắt node của mình?
+Nhập `./phala-node --chain poc2 --name "node name | testname"`
+
+### Tôi nên làm gì sau khi nó hiển thị `InvalidLestenMultiaddr` ?
+Vui lòng nâng cấp thời gian chạy node của bạn lên poc2-3.0-alpha1 bằng cách sử dụng
+
+```
+curl -sL https://github.com/Phala-Network/phala-blockchain/releases/download/poc2-3.0-alpha1/phala-node -o phala-node
+
+rm -f ./phala-node
+curl -sL https://github.com/Phala-Network/phala-blockchain/releases/download/poc2-3.0-alpha1/phala-node -o phala-node
+./phala-node --chain poc2 --name "h4x | Fz6if35RXq2jgYeGELBXiTBnSdE8NqDkA3iah5dG3hBaWXd"
+```
+
+### Sự khác biệt giữa TEE, GK và Node trên Bảng điều khiển Phala là gì?
+* Node: Full-node
+* TEE: Thiết lập node Gatekeeper nhưng đang chờ đăng ký
+* GK: Gatekeeper đã đăng ký thành công
+
+### Tôi có thể liên kết nhiều nút với một tài khoản testnet không?
+Một nút chỉ có thể được liên kết với một tài khoản testnet. Nếu bạn đang chạy 20 nút, bạn phải tạo 20 tài khoản testnet và đặt danh tính trên chuỗi cho tất cả chúng. :)
+
+### Kiểm tra kỷ nguyên hiệu quả của tôi ở đâu?
+Vui lòng truy cập https://poc2-dashboard.phala.network/#/
