@@ -5,7 +5,7 @@
 ### CÁC CÂU HỎI THƯỜNG GẶP
 * [Sự kiện & Thủ tục](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#sự-kiện--thủ-tục)
   - [Làm thế nào để yêu cầu test token?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Làm-thế-nào-để-yêu-cầu-test-token)
-  - [Tại sao nó hiển thị không đủ thông báo khi tôi xác minh tài khoản của mình?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Tại-sao-nó-hiển-thị-không-đủ-thông-báo-khi-tôi-xác-minh-tài-khoản-của-mình)
+  - [Tại sao nó hiển thị `insufficientblance` khi tôi xác minh tài khoản của mình?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Tại-sao-nó-hiển-thị-insufficientblance-khi-tôi-xác-minh-tài-khoản-của-mình)
   - [Tại sao thiếu phần hướng dẫn Trò Chơi Đoán Giá Bí Mật?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Tại-sao-thiếu-phần-hướng-dẫn-Trò-Chơi-Đoán-Giá-Bí-Mật)
   - [Tôi có thể liên kết nhiều tài khoản testnet với 1 tên người dùng Telegram/địa chỉ ETH không?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Tôi-có-thể-liên-kết-nhiều-tài-khoản-testnet-với-1-tên-người-dùng-Telegram-địa-chỉ-ETH-không)
 
@@ -16,8 +16,11 @@
 ### Làm thế nào để yêu cầu test token?
 Vui lòng tham gia https://t.me/phalafaucet và gửi `/drip [your testnet address]`
 
-### Tại sao nó hiển thị không đủ thông báo khi tôi xác minh tài khoản của mình?
+### Tại sao nó hiển thị `insufficientblance` khi tôi xác minh tài khoản của mình?
+Đặt Danh tính trên chuỗi sẽ cần **10** mã thông báo thử nghiệm. Vui lòng cố gắng lấy thêm mã thông báo thử nghiệm.
 
 ### Tại sao thiếu phần hướng dẫn Trò Chơi Đoán Giá Bí Mật?
+[Trò chơi Đoán Giá Bí mật](https://github.com/Phala-community/Wiki-Vietnam/wiki/Tr%C3%B2-ch%C6%A1i-Oracle-b%C3%AD-m%E1%BA%ADt) hiện đã bị tạm dừng để cải thiện chức năng. Chúng tôi đang phát triển một địa chỉ đặc biệt cho thành viên nhóm Phala để kiểm tra chi tiết về số tiền chuyển riêng (Có nghĩa là chúng tôi cũng không thể xác định được nguồn chuyển riêng). Hãy theo dõi sự thay đổi của tin nhắn ghim :)
 
 ### Tôi có thể liên kết nhiều tài khoản testnet với 1 tên người dùng Telegram/địa chỉ ETH không?
+Vâng.
