@@ -4,7 +4,7 @@
 
 ### CÁC CÂU HỎI THƯỜNG GẶP
 * [Sự kiện & Thủ tục](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#sự-kiện--thủ-tục)
-  - [Làm thế nào để yêu cầu test token?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Làm-thế-nào-để-yêu-cầu-test-token?)
+  - [Làm thế nào để yêu cầu test token?](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ#Làm-thế-nào-để-yêu-cầu-test-token)
 
 ***
 # Sự kiện & Thủ tục
