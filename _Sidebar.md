@@ -2,7 +2,7 @@
     * [Testnet FAQ](https://github.com/Phala-community/Wiki-Vietnam/wiki/Testnet-FAQ)
     * [🎁Kiểm tra và Yêu cầu](https://github.com/Phala-community/Wiki-Vietnam/wiki/10-PHA-cho-m%E1%BB%8Di-ng%C6%B0%E1%BB%9Di-%7C-Ki%E1%BB%83m-tra-v%C3%A0-x%C3%A1c-nh%E1%BA%ADn-quy%E1%BB%81n-s%E1%BB%9F-h%E1%BB%AFu)
 * Nhận giải thưởng
-    * 🎁Hướng dẫn xác nhận phần thưởng
+    * [🎁Hướng dẫn xác nhận phần thưởng](https://github.com/Phala-community/Wiki-Vietnam/wiki/C%C3%A1ch-nh%E1%BA%ADn-Ph%E1%BA%A7n-th%C6%B0%E1%BB%9Fng-PHA-c%E1%BB%A7a-b%E1%BA%A1n)
     * [Testnet Rorschach](https://github.com/Phala-community/Wiki-Vietnam/wiki/Nh%E1%BA%ADn-Gi%E1%BA%A3i-th%C6%B0%E1%BB%9Fng)
     * [Hồ sơ](https://github.com/Phala-community/Wiki-Vietnam/wiki/Nh%E1%BA%ADn-Gi%E1%BA%A3i-th%C6%B0%E1%BB%9Fng)
 * Airdrop
