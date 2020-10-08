@@ -33,4 +33,4 @@ Mạng xã hội (Twitter, Reddit, v.v.) | 5 PHA/nền tảng
 ![](https://camo.githubusercontent.com/aed1301981896923aecb064a7c1a5298e88a90dd/68747470733a2f2f696d6775722e636f6d2f6336413542484d2e706e67)
 
 ## Nhận giải thưởng
-Người chiến thắng và giải thưởng của họ sẽ được đăng tại đây.
+Người chiến thắng và giải thưởng của họ sẽ được đăng [tại đây](https://github.com/Phala-community/Wiki-Vietnam/wiki/Nh%E1%BA%ADn-Gi%E1%BA%A3i-th%C6%B0%E1%BB%9Fng).
