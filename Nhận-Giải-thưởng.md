@@ -1,5 +1,5 @@
 Mục lục:
-* [8/1/2020 - Quà tặng kỷ niệm 1000 Node](
+* [8/1/2020 - Quà tặng kỷ niệm 1000 Node](https://github.com/Phala-community/Wiki-Vietnam/wiki/Nh%E1%BA%ADn-Gi%E1%BA%A3i-th%C6%B0%E1%BB%9Fng#812020---Quà-tặng-kỷ-niệm-1000-Node)
 Test and Claim (PoC-1)
 Full-node Running & Gatekeeper Running
 Secret Oracle Game
