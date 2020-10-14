@@ -10,7 +10,7 @@
     * Sóng II: Đấu giá Polkadot Parachain
     * Sóng III: TBC
 * Tiền thưởng
-    * 🎁SGX Test
+    * [🎁SGX Test](https://github.com/Phala-community/Wiki-Vietnam/wiki/Ki%E1%BB%83m-tra-bo-m%E1%BA%A1ch-ch%E1%BB%A7-SGX)
 * Phân tích Web3
 * Tài liệu tham khảo
     * [Danh sách phần cứng có SGX](https://github.com/Phala-community/Wiki-Vietnam/wiki/Danh-s%C3%A1ch-ph%E1%BA%A7n-c%E1%BB%A9ng-SGX)
