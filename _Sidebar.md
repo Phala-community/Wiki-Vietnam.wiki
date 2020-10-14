@@ -11,7 +11,7 @@
     * Sóng III: TBC
 * Tiền thưởng
     * [🎁SGX Test](https://github.com/Phala-community/Wiki-Vietnam/wiki/Ki%E1%BB%83m-tra-bo-m%E1%BA%A1ch-ch%E1%BB%A7-SGX)
-* Phân tích Web3
+* [Phân tích Web3](https://medium.com/phala-network/w3a-the-cutting-edge-of-polkadot-empowered-privacy-protection-1cf641d96fbc)
 * Tài liệu tham khảo
     * [Danh sách phần cứng có SGX](https://github.com/Phala-community/Wiki-Vietnam/wiki/Danh-s%C3%A1ch-ph%E1%BA%A7n-c%E1%BB%A9ng-SGX)
     * [Xây dựng thương hiệu & Swag](https://github.com/Phala-community/Wiki-Vietnam/wiki/X%C3%A2y-d%E1%BB%B1ng-th%C6%B0%C6%A1ng-hi%E1%BB%87u)
